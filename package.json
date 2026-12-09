@@ -1,0 +1,16 @@
+{
+  "name": "streaming-sse-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 24 spec-compliant incremental Server-Sent Events (SSE) parser and OpenAI/Anthropic LLM stream delta assembler.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["sse", "server-sent-events", "streaming", "llm", "openai", "anthropic", "nodejs"],
+  "author": "Kishore K <kishorek1127@gmail.com>",
+  "license": "MIT"
+}
